@@ -1473,7 +1473,134 @@
 
     const sections = APP_DATA.sections;
     const explanationTexts = APP_DATA.explanationTexts;
-    const topicImages = APP_DATA.topicImages;
+    const topicImages = {
+        ...APP_DATA.topicImages,
+
+        // Глава 1: Законы движения и взаимодействия тел (26 фото)
+        "Материальная точка, система отсчёта, перемещение и определение координаты движущегося тела": [
+            "images/grade9/1_1_1.webp",
+            "images/grade9/1_1_2.webp"
+        ],
+        "Равномерное и неравномерное движение, скорость и перемещение при прямолинейном равноускоренном движении, графики скорости": [
+            "images/grade9/1_2_1.webp",
+            "images/grade9/1_2_2.webp",
+            "images/grade9/1_2_3.webp"
+        ],
+        "Скорость при криволинейном движении, движение по окружности с постоянной по модулю скоростью": [
+            "images/grade9/1_3_1.webp",
+            "images/grade9/1_3_2.webp",
+            "images/grade9/1_3_3.webp"
+        ],
+        "Относительность движения, инерциальные системы отсчёта и три закона Ньютона": [
+            "images/grade9/1_4_1.webp",
+            "images/grade9/1_4_2.webp",
+            "images/grade9/1_4_3.webp",
+            "images/grade9/1_4_4.webp"
+        ],
+        "Свободное падение тел, закон всемирного тяготения, ускорение свободного падения, искусственные спутники Земли": [
+            "images/grade9/1_5_1.webp",
+            "images/grade9/1_5_2.webp",
+            "images/grade9/1_5_3.webp"
+        ],
+        "Сила упругости, вес тела, движущегося с ускорением, сила трения": [
+            "images/grade9/1_6_1.webp",
+            "images/grade9/1_6_2.webp",
+            "images/grade9/1_6_3.webp"
+        ],
+        "Условия и виды равновесия тел, центр тяжести тела": [
+            "images/grade9/1_7_1.webp",
+            "images/grade9/1_7_2.webp",
+            "images/grade9/1_7_3.webp"
+        ],
+        "Импульс тела, закон сохранения импульса, реактивное движение и ракеты": [
+            "images/grade9/1_8_1.webp",
+            "images/grade9/1_8_2.webp"
+        ],
+        "Работа силы, мощность, потенциальная и кинетическая энергия, закон сохранения механической энергии": [
+            "images/grade9/1_9_1.webp",
+            "images/grade9/1_9_2.webp",
+            "images/grade9/1_9_3.webp"
+        ],
+
+        // Глава 2: Механические колебания и волны. Звук (9 фото)
+        "Колебательное движение, свободные, гармонические и вынужденные колебания, затухание колебаний, резонанс": [
+            "images/grade9/2_1_1.webp",
+            "images/grade9/2_1_2.webp",
+            "images/grade9/2_1_3.webp"
+        ],
+        "Распространение колебаний в среде, длина волны, скорость распространения волны": [
+            "images/grade9/2_2_1.webp",
+            "images/grade9/2_2_2.webp"
+        ],
+        "Источники звука, звуковые колебания, высота, тембр и громкость звука": [
+            "images/grade9/2_3_1.webp",
+            "images/grade9/2_3_2.webp"
+        ],
+        "Распространение звуковых волн, отражение звука, звуковой резонанс": [
+            "images/grade9/2_4_1.webp",
+            "images/grade9/2_4_2.webp"
+        ],
+
+        // Глава 3: Световые явления. Электромагнитные волны (13 фото)
+        "Источники и распространение света, законы отражения и преломления света, плоское зеркало, полное внутреннее отражение": [
+            "images/grade9/3_1_1.webp",
+            "images/grade9/3_1_2.webp",
+            "images/grade9/3_1_3.webp"
+        ],
+        "Линзы, оптическая сила линзы, изображения, даваемые линзой, глаз и зрение, оптические приборы": [
+            "images/grade9/3_2_1.webp",
+            "images/grade9/3_2_2.webp",
+            "images/grade9/3_2_3.webp",
+            "images/grade9/3_2_4.webp"
+        ],
+        "Интерференция, дифракция, дисперсия света, цвета тел, типы оптических спектров, физический смысл показателя преломления": [
+            "images/grade9/3_3_1.webp",
+            "images/grade9/3_3_2.webp",
+            "images/grade9/3_3_3.webp"
+        ],
+        "Электромагнитные волны, их свойства и диапазоны": [
+            "images/grade9/3_4_1.webp",
+            "images/grade9/3_4_2.webp"
+        ],
+        "Развитие взглядов на природу света": [
+            "images/grade9/3_5_1.webp"
+        ],
+
+        // Глава 4: Строение атома и атомного ядра. Использование энергии атомных ядер (19 фото)
+        "Радиоактивность, модели атомов, поглощение и испускание света атомами, происхождение линейчатых спектров": [
+            "images/grade9/4_1_1.webp",
+            "images/grade9/4_1_2.webp",
+            "images/grade9/4_1_3.webp"
+        ],
+        "Открытие протона и нейтрона, состав атомного ядра, ядерные силы": [
+            "images/grade9/4_2_1.webp",
+            "images/grade9/4_2_2.webp"
+        ],
+        "Экспериментальные методы исследования частиц": [
+            "images/grade9/4_3_1.webp",
+            "images/grade9/4_3_2.webp"
+        ],
+        "Радиоактивные превращения атомных ядер, закон радиоактивного распада, энергия связи, дефект массы": [
+            "images/grade9/4_4_1.webp",
+            "images/grade9/4_4_2.webp",
+            "images/grade9/4_4_3.webp"
+        ],
+        "Деление ядер урана, цепная реакция, ядерный реактор, преобразование внутренней энергии атомных ядер в электрическую": [
+            "images/grade9/4_5_1.webp",
+            "images/grade9/4_5_2.webp",
+            "images/grade9/4_5_3.webp"
+        ],
+        "Атомная энергетика, биологическое действие радиации, термоядерная реакция": [
+            "images/grade9/4_6_1.webp",
+            "images/grade9/4_6_2.webp",
+            "images/grade9/4_6_3.webp"
+        ],
+        "Элементарные частицы и античастицы": [
+            "images/grade9/4_7_1.webp",
+            "images/grade9/4_7_2.webp",
+            "images/grade9/4_7_3.webp"
+        ]
+    };
     const summaryTable9 = APP_DATA.summaryTable9;
 
 
@@ -1842,7 +1969,10 @@
 
             const cap = document.createElement('div');
             cap.className = 'image-card-caption';
-            cap.innerHTML = `<span>${src}</span><span>🔍 Увеличить</span>`;
+            cap.innerHTML = `<span>🔍 Увеличить</span>`;
+            cap.style.justifyContent = 'center';
+            cap.style.cursor = 'pointer';
+            cap.addEventListener('click', () => openModal(src));
 
             card.appendChild(img);
             card.appendChild(cap);
